@@ -22,7 +22,7 @@ Hệ thống quản lý khám chữa bệnh ngoại trú gồm **Web ASP.NET MVC
 - Phát triển chức năng **Home / Đăng nhập**, **Quản lý thuốc (Admin)** và sửa lỗi luồng **thanh toán một phần** (`CT_HD_DT`).
 - Sửa lỗi **API Mobile / JWT** và tinh chỉnh giao diện ứng dụng **Flutter**.
 
-### 2. [BigData](https://github.com/quoccuu2222/BigData)
+### 2. [FlightDelay-BigData-Analytics](https://github.com/quoccuu2222/FlightDelay-BigData-Analytics)
 Hệ thống phân tích dữ liệu lớn và dự đoán chuyến bay bị trễ kết hợp **Hadoop HDFS**, **PySpark**, **MapReduce**, **XGBoost** và **Flask**.
 - Web UI quản lý HDFS (duyệt file, upload, tạo thư mục, download/nén zip, xóa).
 - Phân tích PySpark: tỷ lệ chuyến bay trễ theo sân bay (Top 10), tỷ trọng 5 nguyên nhân độ trễ, `word_count`, `line_count`.
